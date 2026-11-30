@@ -8,4 +8,4 @@ nav_order: 1
 
 Dies ist die Dokumentationsseite für den mobilen Roboter "Mobi" des HWN Studiengangs Robotik & KI. 
 
-![Mobi]({{ '/assets/imgs/mobi/mobi_neu.jpg' | relative_url }})
+![Mobi](/MobiController-Docs/assets/imgs/mobi/mobi_neu.jpg)
